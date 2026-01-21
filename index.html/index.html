@@ -1,0 +1,117 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Site Personnel - TP Informatique</title>
+    <style>
+        body { font-family'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 40px; background-color: #f0f2f5; color: #333; }
+        h1, h2 { color: #2c3e50; text-align: center; border-bottom: 20px solid #3498db; padding-bottom: 10px; }
+        /* SECTION IDENTITÉ - Le style "Carte" */
+        .identity-card { 
+            background: white; 
+            border-left: 5px solid #3498db; 
+            border-right: 5px solid #3498db;
+            border-bottom: 5px solid #3498db;
+            padding: 20px; 
+            border-radius: 10px; 
+            max-width: 600px; 
+            margin: 20px auto 40px auto; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .identity-card p { margin: 5px 0; font-size: 1.1em; }
+        .identity-card strong { color: #3498db; min-width: 100px; display: inline-block; }
+
+        /* Conteneur de la galerie */
+        .biographie-container { display: flex; flex-direction: column; gap: 30px; max-width: 900px; margin: 0 auto 50px auto; }
+
+        /* Chaque bloc Photo + Texte */
+        .bio-card { display: flex; align-items: center; background: white; padding: 10px; border-radius: 10px; box-shadow:10 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .bio-card img { width: 180px; height: 180px; object-fit: cover; border-radius: 5px; border: 1px solid #3498db; margin-right: 30px; }
+
+        .bio-text { flex: 1; }
+        .bio-text h3 { margin-top: 0; color: #e67e22; }
+
+        /* Tableau */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; background: white; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #3498db; color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+
+        @media (max-width: 600px) {
+            .bio-card { flex-direction: column; text-align: center; }
+            .bio-card img { margin-right: 0; margin-bottom: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Bienvenue sur mon site web</h1>
+    <div class="identity-card">
+        <h2>Fiche d'identité</h2>
+        <p><strong>Nom :</strong>NYEMBO</p>
+         <p><strong>Postnom :</strong> MULEWA</p>
+        <p><strong>Prénom :</strong> EVA</p>
+        <p><strong>Études :</strong>preparatoire ESI</p>
+    <h2>Mon Parcours biographique en Images</h2>
+    
+    <div class="biographie-container">
+        <div class="bio-card">
+            <img src="photo" alt="moi à 3 ans"
+            <div class="bio-text">
+                <h3>Souvenir d'Enfance </h3>
+                <p>"C'est ici que tout a commencé je suis né à lubumbashi."</p>
+            </div>
+        </div>
+
+        <div class="bio-card">
+            <img src="PHOTO1.jpeg" alt="Moi à 13 ans">
+            <div class="bio-text">
+            
+                <h3>Mes premiers pas</h3>
+                <p>"j'ai grandi avec mes grands parents loin de mes parents."</p>
+                
+            </div>
+        </div>
+
+        <div class="bio-card">
+            <img src="PHOTO2.jpeg" alt="Moi aujourd'hui">
+            <div class="bio-text">
+                <h3>vie adulte</h3>
+                <p>"je suis venu ici afin de pouvoir obtenir un diplome d'ingeneur."</p>
+            </div>
+        </div>
+
+
+    <h2>Tableau (16 lignes)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>colonne1</th>
+                <th>colonne2</th>
+                <th>colonne3</th>
+                <th>colonne4</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td></td><td></td><td></td></tr>
+            <tr><td>2</td><td></td><td></td><td></td></tr>
+            <tr><td>3</td><td></td><td></td><td></td></tr>
+            <tr><td>4</td><td></td><td></td><td></td></tr>
+            <tr><td>5</td><td></td><td></td><td></td></tr>
+            <tr><td>6</td><td></td><td></td><td> </td></tr>
+            <tr><td>7</td><td></td><td></td><td></td></tr>
+            <tr><td>8</td><td></td><td></td><td></td></tr>
+            <tr><td>9</td><td></td><td></td><td></td></tr>
+            <tr><td>10</td><td></td><td></td></td><td></td></tr>
+            <tr><td>11</td><td></td></td><td></td><td></td></tr>
+            <tr><td>12</td><td></td><td></td><td></td></tr>
+            <tr><td>13</td><td></td><td></td><td></td></tr>
+            <tr><td>14</td><td></td><td></td><td></td></tr>
+            <tr><td>15</td><td></td><td></td><td></td></tr>
+           <tr><td>16</td><td></td><td></td><td></td></tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
